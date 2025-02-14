@@ -2,7 +2,7 @@ Under the hood, IWE represents the text as a binary tree. Where every **header**
 
 <img width="755" alt="image" src="https://github.com/user-attachments/assets/eeb42a6f-e5db-4278-8961-7f815c82911a" />
 
-Since every Markdown text block is a node in the graph, IWE internal model works with a graph of text blocks not a graph of documents. This expands the possibilities of advanced text transformations and graph traversing.  
+Since every Markdown text block is a node in the graph, IWE internal model works with a graph of text blocks not a graph of documents. This expands the possibilities of advanced text transformations and graph traversal.  
 
 ## Notes embedding
 
