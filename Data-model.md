@@ -2,6 +2,15 @@ Under the hood, IWE represents the text as a binary tree. Where every **header**
 
 <img width="755" alt="image" src="https://github.com/user-attachments/assets/eeb42a6f-e5db-4278-8961-7f815c82911a" />
 
+## Notes embedding
+
+IWE can embed referenced notes preserving correct document structure. For example, if a note is embedded under a level 2 header all the headers levels in the embed note are going to be increased by 2. Since all the content is organized in the graph saturate, notes embedding is just a matter of graph traversal. 
+
+<img width="806" alt="image" src="https://github.com/user-attachments/assets/7247d72a-6eeb-48f6-bd26-cecda513aa11" />
+
+
+## Indexing 
+
 Another key aspect is that every element of the text graph has a unique ID and can be referenced in an index. Like this refs index
 
 ``` rust
@@ -14,3 +23,4 @@ pub struct RefIndex {
 This allows for efficient traversal of the graph starting from any point and in any direction.
 
 All the operations on the graph, such as extract/embed notes are build using the graph transformations. In a general sense, IWE is a library for manipulating text graphs which is used to build **LSP** and **CLI** utility.
+
