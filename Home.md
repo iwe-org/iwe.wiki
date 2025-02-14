@@ -4,4 +4,4 @@
 
 # Welcome to the IWE wiki!
 
-Here you can learn about [[main guiding principles]], [[why it exists?]] and how what [[data model]] it uses under the hood.
+Here you can learn about [[main guiding principles]], [[why it exists?]] and what [[data model]] it uses under the hood.
