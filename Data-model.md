@@ -2,7 +2,7 @@ Under the hood, IWE represents the text as a binary tree. Where every **header**
 
 <img width="755" alt="image" src="https://github.com/user-attachments/assets/eeb42a6f-e5db-4278-8961-7f815c82911a" />
 
-Another key aspect is that every element of the loaded text graph is has unique ID and can be referenced in an index. Like this refs index
+Another key aspect is that every element of the text graph has a unique ID and can be referenced in an index. Like this refs index
 
 ``` rust
 pub struct RefIndex {
