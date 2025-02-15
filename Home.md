@@ -5,6 +5,10 @@
 
 []()
 
-[[CLI features]]
-
 Here you can learn about [[main guiding principles]], [[why it exists?]] and what [[data model]] it uses under the hood and more.
+
+More details are available on these pages:
+
+[[LSP features]]
+
+[[CLI features]]
