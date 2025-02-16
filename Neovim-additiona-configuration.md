@@ -128,7 +128,7 @@ nnoremap <silent> gr <Cmd>Telescope lsp_references<CR>
 
 ### Auto-complete config example 
 
-```
+``` lua
     {
         'hrsh7th/nvim-cmp',
         config = function()
