@@ -1,15 +1,16 @@
+Please see the [cheat sheet](/Usage.md#cheat-sheet) for a reference on how to trigger the following features from inside your text editor.
 
 ## Extract/Inline Notes
 
 The extract note action enables the creation of a new document from a section (header). This involves:
 
-1.  Creating a new file containing the selected content.
-2.  Adding a [](block-reference.md) link to the newly created file.
+1. Creating a new file containing the selected content.
+2. Adding a [](block-reference.md) link to the newly created file.
 
 The reverse operation, known as **inline**, allows you to:
 
-1.  Embed the content into the document with [Block-reference](block-reference).
-2.  Remove the link and injected file.
+1. Embed the content into the document with [Block-reference](block-reference).
+2. Remove the link and injected file.
 
 Both operations automatically adjust the header levels as needed to maintain proper document structure.
 
@@ -41,10 +42,10 @@ The search results are ordered by page-rank which is based on the number of refe
 
 LSP offers **auto-formatting**, which typically kicks in when you save your work. This feature helps tidy things up. Here's what gets cleaned up:
 
-1.  Updating link titles to the header of the linked document.
-2.  Adjusting header levels to ensure tree structure.
-3.  Updating the numbering of the ordered lists.
-4.  Fixing newlines, indentations in lists, and much more.
+1. Updating link titles to the header of the linked document.
+2. Adjusting header levels to ensure tree structure.
+3. Updating the numbering of the ordered lists.
+4. Fixing newlines, indentations in lists, and much more.
 
 ## Inlay hints
 
@@ -69,7 +70,7 @@ IWE offers a range of actions to help you perform context-aware transformations 
 
 IWE reads and understands nested structures based on headers. It identifies sub-header relationships. Markdown allows header structures where the nesting isn't clear, like:
 
-``` markdown
+```markdown
 ## First Header
 
 # Second Header
@@ -77,7 +78,7 @@ IWE reads and understands nested structures based on headers. It identifies sub-
 
 IWE automatically fixes the header levels to ensure they're nested correctly. So the example above corrects to:
 
-``` markdown
+```markdown
 # First Header
 
 # Second Header
@@ -87,7 +88,7 @@ IWE automatically fixes the header levels to ensure they're nested correctly. So
 
 IWE can normalize the headers structure by dropping unnecessary header levels, for example:
 
-``` markdown
+```markdown
 # First header
 
 ### Second header
@@ -95,7 +96,7 @@ IWE can normalize the headers structure by dropping unnecessary header levels, f
 
 Will be normalized by dropping unnecessary levels and will look like:
 
-``` markdown
+```markdown
 # First header
 
 ## Second header
