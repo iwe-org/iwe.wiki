@@ -10,7 +10,7 @@ paru -S iwe-bin
 paru -S iwe-git
 ```
 
-> The AUR packages are maintained by [ficcdaf](https://github.com/ficcdaf). If you're having issues with them, please leave a comment on the AUR or contact the linked [maintainer email](https://aur.archlinux.org/account/ficcdaf). 
+> The AUR packages are maintained by [ficcdaf](https://github.com/ficcdaf), and not the owner of this repository. If you're having issues with them, please refrain from leaving issues upstream; instead, leave a comment on the AUR or contact the linked [AUR maintainer email](https://aur.archlinux.org/account/ficcdaf). 
 
 ### From Crates.IO
 
