@@ -10,6 +10,8 @@ paru -S iwe-bin
 paru -S iwe-git
 ```
 
+> The AUR packages are maintained by [ficcdaf](https://github.com/ficcdaf). If you're having issues with them, please leave a comment on the AUR or contact the linked [maintainer email](https://aur.archlinux.org/account/ficcdaf). 
+
 ### From Crates.IO
 
 - Rust and Cargo must be installed on your system. You can get them from [rustup.rs](https://rustup.rs).
