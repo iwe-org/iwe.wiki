@@ -10,7 +10,7 @@ What this means for you is that to interact with IWE from inside your editor, yo
 
 ## Cheat Sheet
 
-Here's a cheat sheet connecting each LSP request with the [IWE feature](/LSP-features.md) it triggers.
+Here's a cheat sheet connecting each LSP request with the [IWE feature](/LSP features.md) it triggers.
 
 | IWE Feature          | LSP Request                  |
 | -------------------- | ---------------------------- |
