@@ -11,8 +11,10 @@ nnoremap <silent> <space>c <cmd>lua vim.lsp.buf.rename()<CR>
 IWE works well with [telescope](https://github.com/nvim-telescope/telescope.nvim).
 
 ``` lua
+nnoremap <silent> gs <Cmd>lua require('telescope.builtin').lsp_dynamic_workspace_symbols()<CR>
+" to see the notes with no parents
+nnoremap <silent> ga <Cmd>lua require('telescope.builtin').lsp_dynamic_workspace_symbols({ symbols = { "namespace" }})<CR>
 nnoremap <silent> gf <Cmd>Telescope find_files<CR>
-nnoremap <silent> gs <Cmd>Telescope lsp_workspace_symbols<CR>
 nnoremap <silent> gS <Cmd>Telescope live_grep<CR>
 nnoremap <silent> g/ <Cmd>Telescope live_grep<CR>
 nnoremap <silent> gr <Cmd>Telescope lsp_references<CR>
