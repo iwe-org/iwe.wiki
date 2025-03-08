@@ -6,7 +6,7 @@
 
 Please see [[usage]] for a brief usage guide.
 
-Here you can learn about [[main guiding principles]], [[why it exists?]] and what [[data model]] it uses under the hood.
+Here you can learn about [[design principles]], [[why it exists?]] and what [[data model]] it uses under the hood.
 
 More details are available on these pages:
 
