@@ -28,6 +28,6 @@ pub struct RefIndex {
 
 Node IDs are generated when graph is loaded into memory and assigned to every bock in the graph. This allows for efficient traversal of the graph starting from any point and in any direction.
 
-All the operations on the graph, such as extract/embed notes are build using the graph transformations. In a general sense, IWE is a library for manipulating [[text blocks graph]] which is used to build **LSP** and **CLI** utility.
+All the operations on the graph, such as extract/embed notes are build using the graph transformations. In a general sense, IWE is a library for manipulating text blocks graph which is used to build **LSP** and **CLI** utility.
 
 
