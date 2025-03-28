@@ -63,3 +63,6 @@ With a list inside it:
 ```
 
 Now, if you move your cursor to the `# Another section` line and use the "Go To References" command (`gr` in Helix), you'll be returned to your _original_ file, the one that **links** to this one.
+
+## Saving Changes
+In Helix, after creating new notes via `extraction` these new notes can be written to disk by using the command `:write-all`. Until this is done they exist only in the helix buffer.
