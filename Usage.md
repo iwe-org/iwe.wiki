@@ -66,3 +66,29 @@ Now, if you move your cursor to the `# Another section` line and use the "Go To 
 
 ## Saving Changes
 In Helix, after creating new notes via `extraction` these new notes can be written to disk by using the command `:write-all`. Until this is done they exist only in the helix buffer.
+
+## Inlining a Previously Extracted Section
+Sections that have been extracted (see above usage example) can have this action reversed, returning the previously-separated note content to the original note. For example, in the given note:
+
+```markdown
+# My First Note
+
+There's some content here.
+
+[Another section](2sbdlvhe)
+```
+Move your cursor anywhere on the `[Another section](2sbdlvhe)` line, invoke the "Code Action" command (`space` + `a` in Helix). Some options from IWE will appear. Select "Inline section". The content will return to the document:
+```markdown
+# My First Note
+
+There's some content here.
+
+## Another section
+
+With a list inside it:
+
+- list item
+- another item
+```
+## Delete Previously Extracted Notes
+Inlining a section returns the content to the original note, but it does not delete the extracted note file created during the initial extraction. These automatically created extracted note files must be deleted manually after inlining.
