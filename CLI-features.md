@@ -24,6 +24,8 @@ iwe <COMMAND> [OPTIONS]
 - `iwe paths`: Lists all the paths present in the graph.
 - `iwe squash`: Traverses the graph to the specified depth combining nodes into a single markdown document.
   - `-d`, `--depth <depth>`: Depth to squash to. Default is `2`.
+- `iwe contents`: generates list of root-documents (notes with no parents). May change in the future.
+- 
 
 > Make sure that you have a copy of your files before you perform bulk actions such as `iwe normalize`.
 
